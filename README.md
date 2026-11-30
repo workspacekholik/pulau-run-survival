@@ -1,8 +1,8 @@
 # RUN ISLAND — Survive. Build. Turn Pirate.
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-2ea44f)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![make.fun](https://img.shields.io/badge/make.fun-survival%20game-0e6b7d)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![make.fun](https://img.shields.io/badge/make.fun-RUN%20ISLAND-gold)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/workspacekholik/pulau-run-survival/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/workspacekholik/pulau-run-survival/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 > Catatan: nama repo proposal `pulau-run-survival` — parent boleh menggantinya saat membuat repo GitHub.
 
